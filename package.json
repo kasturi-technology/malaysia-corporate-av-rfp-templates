@@ -1,0 +1,13 @@
+{
+  "name": "malaysia-corporate-av-rfp-templates",
+  "version": "1.0.0",
+  "description": "MIT-licensed corporate AV, boardroom video conferencing, indoor LED video wall, and Malaysia SIRIM-MCMC/SLA RFP templates maintained by Kasturi Technology Sdn. Bhd.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Kasturi Technology Sdn. Bhd. <sales@kasturi.com.my>",
+  "homepage": "https://www.kasturi.com.my/room-visualiser/"
+}
